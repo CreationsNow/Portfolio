@@ -888,3 +888,51 @@ footer a {
     opacity: 1;
   }
 }
+
+.suunnikas-desc {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+/* Puhelin ja kapea näyttö: työkokemuskortit allekkain */
+@media (max-width: 900px) {
+  .suunnikas-strip {
+    flex-direction: column;
+    gap: 0.6rem;
+    min-height: 0;
+    margin: 0;
+  }
+  .suunnikas-card,
+  .suunnikas-card:first-child,
+  .suunnikas-card:last-child,
+  .suunnikas-card.is-open,
+  .suunnikas-card.is-active {
+    flex: none;
+    margin-left: 0;
+    clip-path: none;
+    border-radius: 12px;
+  }
+  .suunnikas-trigger,
+  .suunnikas-card.is-open .suunnikas-trigger,
+  .suunnikas-card.is-active .suunnikas-trigger {
+    justify-content: flex-start;
+    padding: 1.1rem 1.25rem;
+    text-align: left;
+  }
+  .suunnikas-num,
+  .suunnikas-card.is-open .suunnikas-num,
+  .suunnikas-card.is-active .suunnikas-num {
+    font-size: 1.15rem;
+    transform: none;
+  }
+  .suunnikas-body {
+    padding: 0 1.25rem 1.25rem;
+  }
+  .suunnikas-title {
+    font-size: 1.2rem;
+  }
+  .suunnikas-role {
+    font-size: 0.95rem;
+  }
+}
